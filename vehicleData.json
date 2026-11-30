@@ -1,0 +1,64 @@
+{
+  "Vehicles": [
+    {
+      "VehicleId": 1,
+      "Brand": "Maruti",
+      "Model": "Swift",
+      "RentPerDay": 1500,
+      "IsAvailable": false,
+      "Type": "Car",
+      "Seats": 5,
+      "EngineCC": 0
+    },
+    {
+      "VehicleId": 2,
+      "Brand": "Mahindra",
+      "Model": "Thar",
+      "RentPerDay": 2500,
+      "IsAvailable": true,
+      "Type": "Car",
+      "Seats": 4,
+      "EngineCC": 0
+    },
+    {
+      "VehicleId": 3,
+      "Brand": "Honda",
+      "Model": "Activa",
+      "RentPerDay": 500,
+      "IsAvailable": true,
+      "Type": "Bike",
+      "Seats": 0,
+      "EngineCC": 110
+    },
+    {
+      "VehicleId": 4,
+      "Brand": "Royal Enfield",
+      "Model": "Classic 350",
+      "RentPerDay": 1000,
+      "IsAvailable": true,
+      "Type": "Bike",
+      "Seats": 0,
+      "EngineCC": 350
+    },
+    {
+      "VehicleId": 5,
+      "Brand": "Maruti",
+      "Model": "Dzire",
+      "RentPerDay": 2000,
+      "IsAvailable": true,
+      "Type": "Car",
+      "Seats": 5,
+      "EngineCC": 0
+    }
+  ],
+  "Rentals": [
+    {
+      "RentalId": 1,
+      "CustomerName": "Anshika Rawat",
+      "VehicleId": 1,
+      "RentalDays": 2,
+      "TotalCost": 3000,
+      "RentalStatus": "Active"
+    }
+  ]
+}
